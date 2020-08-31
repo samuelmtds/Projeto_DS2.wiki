@@ -1,1 +1,1 @@
-.
+Diagrama de atividades modelando pelo menos o processo de negócios principal do nosso tema
