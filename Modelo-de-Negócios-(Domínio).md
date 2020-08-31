@@ -1,1 +1,1 @@
-.
+Diagrama de classes com as principais entidades do domínio de aplicação do nosso projeto
