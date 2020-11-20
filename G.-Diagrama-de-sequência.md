@@ -1,5 +1,5 @@
 Caso de uso: Login
-![](https://github.com/samuelmtds/Projeto_DS2/blob/master/SequenciaLogin.png)
+![](https://github.com/samuelmtds/Projeto_DS2/blob/master/sequenciaLogin.png)
 ***********************
 Caso de uso: Criar carteira
 ![](https://github.com/samuelmtds/Projeto_DS2/blob/master/criaCarteira.png)
